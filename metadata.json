@@ -1,0 +1,6 @@
+{
+  "name": "Chroma Extract",
+  "description": "实时图像色彩分析图谱提取器 (Real-time image color spectrum analyzer)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
